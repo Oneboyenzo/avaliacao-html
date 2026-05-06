@@ -1,0 +1,43 @@
+body{ 
+    background-color: rgb(228, 33, 33);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.card{
+    background-color: rgb(0, 195, 255);
+    width: 500px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-shadow: 5px 5px 5px rgb(98, 98, 244);
+    box-shadow: 5px 5px 5px 2px rgb(242, 255, 0);
+    border-radius: 15px;
+    transition-timing-function: ease;
+    transition-duration: 0.5s;
+    transition-property: all;
+ }
+
+
+ .card:hover{ 
+    transform: scale(1.1) ;
+    background-color: rgb(255, 81, 81);
+    box-shadow: 5px 5px 5px 2px rgb(51, 68, 221) ;
+                             
+    
+ }
+
+ button{
+    background-color: aqua;
+  }
+
+
+
+  button:hover{
+    background-color: brown;
+  }
+ 
